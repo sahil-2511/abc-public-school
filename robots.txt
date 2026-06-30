@@ -1,0 +1,16 @@
+# https://www.robotstxt.org/robotstxt.html
+User-agent: *
+Allow: /
+
+# Sitemap
+Sitemap: https://www.abcpublicschool.edu.in/sitemap.xml
+
+# Disallow admin and private directories
+Disallow: /admin/
+Disallow: /private/
+Disallow: /tmp/
+
+# Allow all crawlers to access images and stylesheets
+Allow: /css/
+Allow: /js/
+Allow: /images/

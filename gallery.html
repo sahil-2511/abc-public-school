@@ -1,0 +1,372 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gallery | ABC Public School, Jamshedpur</title>
+  <meta name="description" content="View high-resolution photos and videos of ABC Public School campus, smart classrooms, science labs, annual events, sports meets, and student projects.">
+  <meta name="keywords" content="School photo gallery Jamshedpur, classroom photos, sports day photos, laboratory pictures, video tour, CBSE school pictures">
+  <meta name="author" content="ABC Public School">
+  
+  <!-- Open Graph -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://www.abcpublicschool.edu.in/gallery.html">
+  <meta property="og:title" content="Gallery | ABC Public School, Jamshedpur">
+  <meta property="og:description" content="Browse through the visuals capturing the vibrant student life at our campus.">
+  <meta property="og:image" content="https://images.unsplash.com/photo-1580582932707-520aed937b7b?w=1200">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/x-icon" href="https://images.unsplash.com/photo-1546410531-bb4caa6b424d?w=32">
+
+  <!-- Fonts & Libraries -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css" rel="stylesheet">
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" rel="stylesheet">
+  <link href="css/style.css" rel="stylesheet">
+</head>
+<body>
+
+  <!-- Preloader -->
+  <div id="preloader">
+    <div class="loader">
+      <div class="loader-logo">ABC <span class="gold">Public School</span></div>
+      <div class="loader-spinner"></div>
+    </div>
+  </div>
+
+  <!-- Navbar (Solid on inner pages) -->
+  <nav class="navbar navbar-expand-lg fixed-top scrolled" id="mainNavbar">
+    <div class="container">
+      <a class="navbar-brand" href="index.html">
+        <div class="brand-icon"><i class="fas fa-graduation-cap"></i></div>
+        <div class="brand-text">ABC Public School<small>Excellence in Education</small></div>
+      </a>
+      <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto align-items-lg-center gap-1">
+          <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="academics.html">Academics</a></li>
+          <li class="nav-item"><a class="nav-link" href="admissions.html">Admissions</a></li>
+          <li class="nav-item"><a class="nav-link" href="faculty.html">Faculty</a></li>
+          <li class="nav-item"><a class="nav-link active" href="gallery.html">Gallery</a></li>
+          <li class="nav-item"><a class="nav-link" href="news-events.html">News</a></li>
+          <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+        </ul>
+        <button class="theme-toggle ms-lg-3" id="darkModeToggle" aria-label="Toggle dark mode">
+          <i class="fas fa-moon"></i>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Page Header -->
+  <header class="page-header">
+    <div class="container position-relative z-3">
+      <h1 class="animate__animated animate__fadeInDown">Media Gallery</h1>
+      <p class="animate__animated animate__fadeInUp">Browse photographs and video clips capturing school celebrations, projects, and active sports.</p>
+      <nav class="breadcrumb-custom animate__animated animate__fadeInUp">
+        <a href="index.html">Home</a>
+        <span class="separator"><i class="fas fa-chevron-right"></i></span>
+        <span class="current">Gallery</span>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Photo Gallery Section -->
+  <section class="section">
+    <div class="container">
+      <div class="section-header text-center">
+        <span class="section-badge"><i class="fas fa-camera"></i> Photos</span>
+        <h2 class="section-title">Campus & <span class="highlight">Student Life</span></h2>
+        <div class="divider mb-3"></div>
+      </div>
+
+      <!-- Filters -->
+      <div class="gallery-filters" data-aos="fade-up">
+        <button class="gallery-filter-btn active" data-filter="all">All Photos</button>
+        <button class="gallery-filter-btn" data-filter="campus">Campus</button>
+        <button class="gallery-filter-btn" data-filter="academics">Academics</button>
+        <button class="gallery-filter-btn" data-filter="sports">Sports</button>
+        <button class="gallery-filter-btn" data-filter="events">Events</button>
+        <button class="gallery-filter-btn" data-filter="cultural">Cultural</button>
+      </div>
+
+      <!-- Grid -->
+      <div class="row g-4" data-aos="fade-up">
+        <!-- 1. Campus -->
+        <div class="col-lg-4 col-md-6 gallery-grid-item" data-category="campus">
+          <div class="gallery-item" data-lightbox="https://images.unsplash.com/photo-1580582932707-520aed937b7b?w=1200">
+            <img src="https://images.unsplash.com/photo-1580582932707-520aed937b7b?w=800" alt="Main School Building">
+            <div class="gallery-overlay">
+              <span class="gallery-title">Central Campus Building</span>
+              <div class="gallery-icon"><i class="fas fa-search-plus"></i></div>
+            </div>
+          </div>
+        </div>
+        <!-- 2. Academics -->
+        <div class="col-lg-4 col-md-6 gallery-grid-item" data-category="academics">
+          <div class="gallery-item" data-lightbox="https://images.unsplash.com/photo-1427504494785-3a9ca7044f45?w=1200">
+            <img src="https://images.unsplash.com/photo-1427504494785-3a9ca7044f45?w=800" alt="Classroom Discussion">
+            <div class="gallery-overlay">
+              <span class="gallery-title">Grade 10 Biology Discussion</span>
+              <div class="gallery-icon"><i class="fas fa-search-plus"></i></div>
+            </div>
+          </div>
+        </div>
+        <!-- 3. Sports -->
+        <div class="col-lg-4 col-md-6 gallery-grid-item" data-category="sports">
+          <div class="gallery-item" data-lightbox="https://images.unsplash.com/photo-1461896836934-bd45ba8fcfdb?w=1200">
+            <img src="https://images.unsplash.com/photo-1461896836934-bd45ba8fcfdb?w=800" alt="Running Track Trials">
+            <div class="gallery-overlay">
+              <span class="gallery-title">Annual Track & Field Meets</span>
+              <div class="gallery-icon"><i class="fas fa-search-plus"></i></div>
+            </div>
+          </div>
+        </div>
+        <!-- 4. Events -->
+        <div class="col-lg-4 col-md-6 gallery-grid-item" data-category="events">
+          <div class="gallery-item" data-lightbox="https://images.unsplash.com/photo-1540575467063-178a50c2df87?w=1200">
+            <img src="https://images.unsplash.com/photo-1540575467063-178a50c2df87?w=800" alt="Auditorium Presentation">
+            <div class="gallery-overlay">
+              <span class="gallery-title">Annual Prize Ceremony</span>
+              <div class="gallery-icon"><i class="fas fa-search-plus"></i></div>
+            </div>
+          </div>
+        </div>
+        <!-- 5. Academics -->
+        <div class="col-lg-4 col-md-6 gallery-grid-item" data-category="academics">
+          <div class="gallery-item" data-lightbox="https://images.unsplash.com/photo-1481627834876-b7833e8f5570?w=1200">
+            <img src="https://images.unsplash.com/photo-1481627834876-b7833e8f5570?w=800" alt="Library Study">
+            <div class="gallery-overlay">
+              <span class="gallery-title">Central Library Reading Room</span>
+              <div class="gallery-icon"><i class="fas fa-search-plus"></i></div>
+            </div>
+          </div>
+        </div>
+        <!-- 6. Cultural -->
+        <div class="col-lg-4 col-md-6 gallery-grid-item" data-category="cultural">
+          <div class="gallery-item" data-lightbox="https://images.unsplash.com/photo-1513364776144-60967b0f800f?w=1200">
+            <img src="https://images.unsplash.com/photo-1513364776144-60967b0f800f?w=800" alt="Art Workshop">
+            <div class="gallery-overlay">
+              <span class="gallery-title">Acrylic Painting Classes</span>
+              <div class="gallery-icon"><i class="fas fa-search-plus"></i></div>
+            </div>
+          </div>
+        </div>
+        <!-- 7. Campus -->
+        <div class="col-lg-4 col-md-6 gallery-grid-item" data-category="campus">
+          <div class="gallery-item" data-lightbox="https://images.unsplash.com/photo-1562774053-701939374585?w=1200">
+            <img src="https://images.unsplash.com/photo-1562774053-701939374585?w=800" alt="Chemistry Lab Setup">
+            <div class="gallery-overlay">
+              <span class="gallery-title">Modern Chemistry Lab Block</span>
+              <div class="gallery-icon"><i class="fas fa-search-plus"></i></div>
+            </div>
+          </div>
+        </div>
+        <!-- 8. Sports -->
+        <div class="col-lg-4 col-md-6 gallery-grid-item" data-category="sports">
+          <div class="gallery-item" data-lightbox="https://images.unsplash.com/photo-1529390079861-591de354faf5?w=1200">
+            <img src="https://images.unsplash.com/photo-1529390079861-591de354faf5?w=800" alt="Students Playing Basketball">
+            <div class="gallery-overlay">
+              <span class="gallery-title">Inter-Class Basketball Finals</span>
+              <div class="gallery-icon"><i class="fas fa-search-plus"></i></div>
+            </div>
+          </div>
+        </div>
+        <!-- 9. Events -->
+        <div class="col-lg-4 col-md-6 gallery-grid-item" data-category="events">
+          <div class="gallery-item" data-lightbox="https://images.unsplash.com/photo-1523580846011-d3a5bc25702b?w=1200">
+            <img src="https://images.unsplash.com/photo-1523580846011-d3a5bc25702b?w=800" alt="Graduation Day">
+            <div class="gallery-overlay">
+              <span class="gallery-title">Grade 12 Convocation Day</span>
+              <div class="gallery-icon"><i class="fas fa-search-plus"></i></div>
+            </div>
+          </div>
+        </div>
+        <!-- 10. Cultural -->
+        <div class="col-lg-4 col-md-6 gallery-grid-item" data-category="cultural">
+          <div class="gallery-item" data-lightbox="https://images.unsplash.com/photo-1511379938547-c1f69419868d?w=1200">
+            <img src="https://images.unsplash.com/photo-1511379938547-c1f69419868d?w=800" alt="Music Recital Room">
+            <div class="gallery-overlay">
+              <span class="gallery-title">Classical Vocal Training Room</span>
+              <div class="gallery-icon"><i class="fas fa-search-plus"></i></div>
+            </div>
+          </div>
+        </div>
+        <!-- 11. Academics -->
+        <div class="col-lg-4 col-md-6 gallery-grid-item" data-category="academics">
+          <div class="gallery-item" data-lightbox="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?w=1200">
+            <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?w=800" alt="Computer Programming Class">
+            <div class="gallery-overlay">
+              <span class="gallery-title">Advanced Programming Session</span>
+              <div class="gallery-icon"><i class="fas fa-search-plus"></i></div>
+            </div>
+          </div>
+        </div>
+        <!-- 12. Campus -->
+        <div class="col-lg-4 col-md-6 gallery-grid-item" data-category="campus">
+          <div class="gallery-item" data-lightbox="https://images.unsplash.com/photo-1523050854058-8df90110c476?w=1200">
+            <img src="https://images.unsplash.com/photo-1523050854058-8df90110c476?w=800" alt="Campus Assembly Grounds">
+            <div class="gallery-overlay">
+              <span class="gallery-title">Morning Prayer Assembly Courtyard</span>
+              <div class="gallery-icon"><i class="fas fa-search-plus"></i></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Video Gallery Section -->
+  <section class="section section-bg">
+    <div class="container">
+      <div class="section-header text-center">
+        <span class="section-badge"><i class="fas fa-video"></i> Video Tours</span>
+        <h2 class="section-title">School Life <span class="highlight">Videos</span></h2>
+        <div class="divider mb-3"></div>
+      </div>
+      <div class="row g-4 justify-content-center">
+        <div class="col-lg-4 col-md-6" data-aos="zoom-in" data-aos-delay="100">
+          <div class="video-card" data-bs-toggle="modal" data-bs-target="#videoModal" data-src="https://www.youtube.com/embed/dQw4w9WgXcQ">
+            <img src="https://images.unsplash.com/photo-1580582932707-520aed937b7b?w=800" alt="Video Campus Tour">
+            <div class="play-btn"><i class="fas fa-play"></i></div>
+            <div class="infra-overlay bg-transparent p-3" style="position:absolute; bottom:0; width:100%; color:#fff; background:linear-gradient(transparent, rgba(0,0,0,0.8)) !important;">
+              <h6 class="mb-0 fw-semibold">Campus Aerial Tour</h6>
+            </div>
+          </div>
+        </div>
+        <div class="col-lg-4 col-md-6" data-aos="zoom-in" data-aos-delay="200">
+          <div class="video-card" data-bs-toggle="modal" data-bs-target="#videoModal" data-src="https://www.youtube.com/embed/dQw4w9WgXcQ">
+            <img src="https://images.unsplash.com/photo-1540575467063-178a50c2df87?w=800" alt="Video Annual Day">
+            <div class="play-btn"><i class="fas fa-play"></i></div>
+            <div class="infra-overlay bg-transparent p-3" style="position:absolute; bottom:0; width:100%; color:#fff; background:linear-gradient(transparent, rgba(0,0,0,0.8)) !important;">
+              <h6 class="mb-0 fw-semibold">Annual Day Cultural Highlights</h6>
+            </div>
+          </div>
+        </div>
+        <div class="col-lg-4 col-md-6" data-aos="zoom-in" data-aos-delay="300">
+          <div class="video-card" data-bs-toggle="modal" data-bs-target="#videoModal" data-src="https://www.youtube.com/embed/dQw4w9WgXcQ">
+            <img src="https://images.unsplash.com/photo-1461896836934-bd45ba8fcfdb?w=800" alt="Video Sports Day">
+            <div class="play-btn"><i class="fas fa-play"></i></div>
+            <div class="infra-overlay bg-transparent p-3" style="position:absolute; bottom:0; width:100%; color:#fff; background:linear-gradient(transparent, rgba(0,0,0,0.8)) !important;">
+              <h6 class="mb-0 fw-semibold">Annual Sports Day Finals</h6>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Video Modal -->
+  <div class="modal fade video-modal" id="videoModal" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered modal-lg">
+      <div class="modal-content">
+        <div class="modal-body position-relative">
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+          <iframe id="videoIframe" src="" title="School Video Tour" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="row g-4">
+        <div class="col-lg-4 col-md-6">
+          <div class="footer-brand">
+            <div class="brand-icon"><i class="fas fa-graduation-cap"></i></div>
+            <div class="brand-name">ABC Public School</div>
+          </div>
+          <p>Nurturing young minds since 1995. ABC Public School is committed to providing quality education and holistic development to shape the leaders of tomorrow.</p>
+          <div class="footer-social">
+            <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+            <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+            <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+            <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+            <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+          </div>
+        </div>
+        <div class="col-lg-2 col-md-6">
+          <h5>Quick Links</h5>
+          <ul class="footer-links">
+            <li><a href="about.html"><i class="fas fa-chevron-right"></i> About Us</a></li>
+            <li><a href="academics.html"><i class="fas fa-chevron-right"></i> Academics</a></li>
+            <li><a href="admissions.html"><i class="fas fa-chevron-right"></i> Admissions</a></li>
+            <li><a href="faculty.html"><i class="fas fa-chevron-right"></i> Faculty</a></li>
+            <li><a href="gallery.html"><i class="fas fa-chevron-right"></i> Gallery</a></li>
+            <li><a href="contact.html"><i class="fas fa-chevron-right"></i> Contact</a></li>
+          </ul>
+        </div>
+        <div class="col-lg-3 col-md-6">
+          <h5>Academics</h5>
+          <ul class="footer-links">
+            <li><a href="academics.html"><i class="fas fa-chevron-right"></i> Curriculum</a></li>
+            <li><a href="academics.html"><i class="fas fa-chevron-right"></i> Smart Classes</a></li>
+            <li><a href="academics.html"><i class="fas fa-chevron-right"></i> Laboratories</a></li>
+            <li><a href="academics.html"><i class="fas fa-chevron-right"></i> Library</a></li>
+            <li><a href="academics.html"><i class="fas fa-chevron-right"></i> Sports</a></li>
+            <li><a href="news-events.html"><i class="fas fa-chevron-right"></i> Events</a></li>
+          </ul>
+        </div>
+        <div class="col-lg-3 col-md-6">
+          <h5>Contact Info</h5>
+          <ul class="footer-contact">
+            <li><i class="fas fa-map-marker-alt"></i><span>Bistupur Main Road, Jamshedpur, Jharkhand 831001, India</span></li>
+            <li><i class="fas fa-phone-alt"></i><span>+91 657 234 5678<br>+91 657 234 5679</span></li>
+            <li><i class="fas fa-envelope"></i><span>info@abcpublicschool.edu.in<br>admissions@abcpublicschool.edu.in</span></li>
+            <li><i class="fas fa-clock"></i><span>Mon - Sat: 7:30 AM - 2:30 PM</span></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 ABC Public School, Jamshedpur. All Rights Reserved.</p>
+        <div class="footer-bottom-links">
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms of Use</a>
+          <a href="#">Sitemap</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scroll to Top & Lightbox -->
+  <button class="scroll-top" id="scrollTopBtn" aria-label="Scroll to top"><i class="fas fa-arrow-up"></i></button>
+
+  <div class="lightbox" id="lightbox">
+    <button class="lightbox-close" aria-label="Close"><i class="fas fa-times"></i></button>
+    <button class="lightbox-nav lightbox-prev" aria-label="Previous"><i class="fas fa-chevron-left"></i></button>
+    <img src="" alt="Gallery Preview Image">
+    <button class="lightbox-nav lightbox-next" aria-label="Next"><i class="fas fa-chevron-right"></i></button>
+  </div>
+
+  <!-- Scripts -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <script src="js/main.js"></script>
+  <script>
+    // Video Modal Src Bindings
+    const videoModal = document.getElementById('videoModal');
+    if (videoModal) {
+      const iframe = document.getElementById('videoIframe');
+      const cards = document.querySelectorAll('.video-card');
+      
+      cards.forEach(card => {
+        card.addEventListener('click', () => {
+          const src = card.getAttribute('data-src');
+          iframe.src = src;
+        });
+      });
+      
+      videoModal.addEventListener('hidden.bs.modal', () => {
+        iframe.src = '';
+      });
+    }
+  </script>
+</body>
+</html>
