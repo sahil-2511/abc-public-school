@@ -127,11 +127,13 @@ No build tools required! This is a pure HTML/CSS/JS project.
 
 ### GitHub Pages
 
-1. Push code to GitHub repository
-2. Go to **Settings → Pages**
-3. Select **Source**: `main` branch, `/ (root)` directory
-4. Click **Save**
-5. Your site will be live at `https://your-username.github.io/abc-public-school/`
+1. Push this project to a GitHub repository.
+2. Open **Settings → Pages**.
+3. Set **Source** to **GitHub Actions**.
+4. Push to the `main` branch to trigger the deploy workflow.
+5. Your site will be published at `https://your-username.github.io/your-repo-name/`.
+
+This repository includes a GitHub Actions workflow that deploys the static site from the repository root, so no build step is required.
 
 ### Netlify
 
